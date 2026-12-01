@@ -7,3 +7,5 @@ pub static LOCALEDIR: &str = @LOCALEDIR@;
 pub static PKGDATADIR: &str = @PKGDATADIR@;
 pub static APPLICATION_ID: &str = @APPLICATION_ID@;
 pub static PROFILE: &str = @PROFILE@;
+pub static LASTFM_API_KEY: &str = @LASTFM_API_KEY@;
+pub static LASTFM_API_SECRET: &str = @LASTFM_API_SECRET@;

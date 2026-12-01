@@ -18,6 +18,8 @@ conf.set_quoted('LOCALEDIR', get_option('prefix') / get_option('localedir'))
 conf.set_quoted('PKGDATADIR', pkgdatadir)
 conf.set_quoted('APPLICATION_ID', application_id)
 conf.set_quoted('PROFILE', get_option('profile'))
+conf.set_quoted('LASTFM_API_KEY', get_option('lastfm_api_key'))
+conf.set_quoted('LASTFM_API_SECRET', get_option('lastfm_api_secret'))
 
 config_rs = configure_file(
   input: 'config.rs.in',

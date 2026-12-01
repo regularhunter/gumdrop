@@ -413,6 +413,12 @@ impl Song {
         }
     }
 
+    pub fn tags(&self) -> (Option<String>, Option<String>, Option<String>) {
+        let data = self.imp().data.borrow();
+        let tag = |s: Option<&str>| s.map(str::trim).filter(|s| !s.is_empty()).map(String::from);
+        (tag(data.artist()), tag(data.title()), tag(data.album()))
+    }
+
     pub fn cover_texture(&self) -> Option<gdk::Texture> {
         self.imp().data.borrow().cover_texture().cloned()
     }
