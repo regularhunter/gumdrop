@@ -16,9 +16,10 @@ use log::{debug, error};
 use crate::{
     application::ApplicationAction,
     audio::{
-        Controller, CoverCache, GstBackend, InhibitController, MprisController, PlayerState, Queue,
-        Song, WaveformGenerator,
+        Controller, CoverCache, GstBackend, InhibitController, LastfmController, MprisController,
+        PlayerState, Queue, Song, WaveformGenerator,
     },
+    lastfm,
 };
 
 #[derive(Clone, Debug)]
@@ -137,6 +138,11 @@ impl AudioPlayer {
 
         let inhibit_controller = InhibitController::new();
         controllers.push(Box::new(inhibit_controller));
+
+        // Without an API key nobody can sign in so there is nothing to report
+        if lastfm::is_configured() {
+            controllers.push(Box::new(LastfmController::new()));
+        }
 
         let waveform_generator = WaveformGenerator::new();
         controllers.push(Box::new(waveform_generator.clone()));
