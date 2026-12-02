@@ -128,7 +128,7 @@
                 <property name="child">
                   <object class="AdwStatusPage">
                     <property name="icon-name">dialog-information-symbolic</property>
-                    <property name="title" translatable="yes">Last.fm Is Unavailable</property>
+                    <property name="title" translatable="yes">Last.fm is Unavailable</property>
                     <property name="description" translatable="yes">This version of Gumdrop was built without a Last.fm API key</property>
                     <style>
                       <class name="compact"/>
