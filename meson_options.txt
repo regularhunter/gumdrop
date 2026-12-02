@@ -11,3 +11,14 @@ option (
   ],
   value: 'default',
 )
+# Last.fm API account for scrobbling from https://www.last.fm/api/account/create
+option (
+  'lastfm_api_key',
+  type: 'string',
+  value: '',
+)
+option (
+  'lastfm_api_secret',
+  type: 'string',
+  value: '',
+)
