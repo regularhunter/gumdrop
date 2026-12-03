@@ -68,8 +68,7 @@
     <release version="0.4.0" date="2026-12-02">
       <description>
         <ul>
-          <li>Add right-click menu in queue for individual song removal</li>
-          <li>Code cleaup</li>
+          <li>Add Last.fm support</li>
         </ul>
       </description>
     </release>
