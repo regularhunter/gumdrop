@@ -68,7 +68,7 @@
     <release version="0.4.0" date="2026-12-02">
       <description>
         <ul>
-          <li>Add Last.fm support</li>
+          <li>Add Last.fm support (now requires network permissions)</li>
         </ul>
       </description>
     </release>

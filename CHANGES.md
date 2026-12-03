@@ -4,7 +4,7 @@ All notable changes to this project will be documented in this file.
 
 ## 0.4.0 - 2026-12-02
 
-- Last.fm support
+- Last.fm support (now requires network permissions)
 
 ## 0.3.5 - 2026-11-22
 
