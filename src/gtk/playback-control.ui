@@ -176,6 +176,12 @@
     </section>
     <section>
       <item>
+        <attribute name="label" translatable="yes">_Last.fm Login</attribute>
+        <attribute name="action">win.connect-lastfm</attribute>
+      </item>
+    </section>
+    <section>
+      <item>
         <attribute name="label" translatable="yes">_Match Cover Art</attribute>
         <attribute name="action">win.enable-recoloring</attribute>
       </item>

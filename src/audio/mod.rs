@@ -22,7 +22,8 @@
 // ├── Queue: the queue tracker GListModel
 // ├── GstBackend: a GstPlayer wrapper
 // ╰── controllers: external bits of code that interact with the state
-//     ╰── MprisController: an MPRIS wrapper
+//     ├── MprisController: an MPRIS wrapper
+//     ╰── LastfmController: Last.fm now playing and scrobbling
 //
 // The AudioPlayer object creates a glib::Sender/Receiver channel pair, and
 // passes the sender to the controllers; whenever the controllers update their
@@ -44,8 +45,10 @@ mod cover_cache;
 pub use cover_cache::CoverCache;
 
 mod inhibit_controller;
+mod lastfm_controller;
 mod mpris_controller;
 pub use inhibit_controller::InhibitController;
+pub use lastfm_controller::LastfmController;
 pub use mpris_controller::MprisController;
 
 mod gst_backend;

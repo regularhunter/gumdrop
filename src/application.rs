@@ -16,6 +16,7 @@ use log::{debug, warn};
 use crate::{
     audio::AudioPlayer,
     config::{APPLICATION_ID, VERSION},
+    lastfm,
     i18n::i18n,
     library::{scanner, LibraryDB},
     utils,
@@ -97,6 +98,7 @@ mod imp {
             gtk::Window::set_default_icon_name(APPLICATION_ID);
 
             self.obj().setup_library();
+            glib::spawn_future_local(lastfm::restore());
         }
 
         fn activate(&self) {

@@ -11,3 +11,13 @@ option (
   ],
   value: 'default',
 )
+option (
+  'lastfm_api_key',
+  type: 'string',
+  value: 'd360579567fb27ef8384a74722f971c2',
+)
+option (
+  'lastfm_api_secret',
+  type: 'string',
+  value: '9d09410eeeed51214732226a1a55f56e',
+)

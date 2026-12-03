@@ -22,6 +22,7 @@ use crate::{
     drag_overlay::DragOverlay,
     i18n::{i18n, i18n_f, ni18n_f, ni18n_k},
     library::{scanner, LibraryDB},
+    lastfm_dialog::LastfmDialog,
     library_view::{LibraryView, QueueAction},
     playback_control::PlaybackControl,
     queue_view::QueueView,
@@ -216,6 +217,10 @@ mod imp {
                         win.add_files_to_queue(&files);
                     }
                 }
+            });
+            klass.install_action("win.connect-lastfm", None, move |win, _, _| {
+                debug!("Window::win.connect-lastfm()");
+                adw::prelude::AdwDialogExt::present(&LastfmDialog::new(), Some(win));
             });
             klass.install_action_async("win.open-directory", None, async move |win, _, _| {
                 debug!("Window::win.open-directory()");
