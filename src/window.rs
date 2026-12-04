@@ -808,8 +808,8 @@ impl Window {
                 clone!(
                     #[weak(rename_to = win)]
                     self,
-                    move |gen, _| {
-                        let peaks = gen.peaks();
+                    move |generator, _| {
+                        let peaks = generator.peaks();
                         win.imp().waveform_view.set_peaks(peaks);
                     }
                 ),

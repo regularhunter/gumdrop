@@ -56,9 +56,12 @@ fn main() -> glib::ExitCode {
 
     debug!("Setting up pulseaudio environment");
     let app_id = APPLICATION_ID.trim_end_matches(".Devel");
-    env::set_var("PULSE_PROP_application.icon_name", app_id);
-    env::set_var("PULSE_PROP_application.metadata().name", "Gumdrop");
-    env::set_var("PULSE_PROP_media.role", "music");
+    // set_var marked as unsafe in rust 2024
+    unsafe {
+        env::set_var("PULSE_PROP_application.icon_name", app_id);
+        env::set_var("PULSE_PROP_application.metadata().name", "Gumdrop");
+        env::set_var("PULSE_PROP_media.role", "music");
+    }
 
     debug!("Loading resources");
     let resources = match env::var("MESON_DEVENV") {
