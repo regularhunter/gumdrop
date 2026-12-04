@@ -70,6 +70,7 @@
         <ul>
           <li>Add Last.fm support (now requires network permissions)</li>
           <li>Fix reference cycles in queue, cover art cache, and window close/open</li>
+          <li>Update to rust 2024</li>
         </ul>
       </description>
     </release>

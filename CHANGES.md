@@ -6,6 +6,7 @@ All notable changes to this project will be documented in this file.
 
 - Last.fm support (now requires network permissions)
 - Fix reference cycles in queue, cover art cache, and window close/open
+- Update to rust 2024
 
 ## 0.3.5 - 2026-11-22
 
