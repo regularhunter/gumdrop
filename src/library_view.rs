@@ -16,7 +16,7 @@
 
 use std::{
     cell::{Cell, RefCell},
-    collections::HashMap,
+    collections::{HashMap, HashSet},
     path::{Path, PathBuf},
     rc::Rc,
     sync::Mutex,
@@ -1373,6 +1373,23 @@ fn load_cover(cover: Option<&Path>, song: &Path) -> Option<gdk::Texture> {
         );
     }
     texture
+}
+
+pub fn prune_cover_cache(db: &LibraryDB) -> db::Result<()> {
+    let mut in_use = HashSet::new();
+    for album in db.albums()? {
+        in_use.insert(cover_source(album.cover.as_deref(), &album.sample_track).to_path_buf());
+    }
+    for playlist in db.playlists()? {
+        if let Some(song) = playlist.cover_track.as_deref() {
+            in_use.insert(cover_source(playlist.cover.as_deref(), song).to_path_buf());
+        }
+    }
+
+    if let Ok(mut cache) = COVER_CACHE.lock() {
+        cache.retain(|source, _| in_use.contains(source));
+    }
+    Ok(())
 }
 
 fn decode_cover(cover: Option<&Path>, song: &Path) -> Option<gdk::Texture> {

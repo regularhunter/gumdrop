@@ -93,15 +93,19 @@ mod imp {
                 move |_| {
                     glib::timeout_add_local_once(
                         std::time::Duration::from_millis(1500),
-                        move || {
-                            let imp = widget.imp();
-                            if !imp.label_fits.get() {
-                                let animation = imp.animation.get().unwrap();
-                                if animation.state() != adw::AnimationState::Playing {
-                                    animation.play();
+                        clone!(
+                            #[weak]
+                            widget,
+                            move || {
+                                let imp = widget.imp();
+                                if !imp.label_fits.get() {
+                                    let animation = imp.animation.get().unwrap();
+                                    if animation.state() != adw::AnimationState::Playing {
+                                        animation.play();
+                                    }
                                 }
                             }
-                        },
+                        ),
                     );
                 }
             ));

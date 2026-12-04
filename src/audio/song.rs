@@ -435,6 +435,10 @@ impl Song {
         self.imp().data.borrow().cover_uuid().map(|s| s.to_string())
     }
 
+    pub fn has_cover(&self, uuid: &str) -> bool {
+        self.imp().data.borrow().cover_uuid() == Some(uuid)
+    }
+
     pub fn cover_cache(&self) -> Option<PathBuf> {
         self.imp().data.borrow().cover_cache().cloned()
     }

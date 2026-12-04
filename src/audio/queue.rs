@@ -201,6 +201,8 @@ impl Queue {
         }
 
         if n_songs != self.n_songs() {
+            self.release_cover(song);
+
             if was_shuffled {
                 self.imp().model.reshuffle(0);
             }
@@ -209,6 +211,25 @@ impl Queue {
 
         if self.is_empty() {
             self.imp().current_pos.replace(None);
+        }
+    }
+
+    fn release_cover(&self, song: &Song) {
+        let uuid = match song.cover_uuid() {
+            Some(uuid) => uuid,
+            None => return,
+        };
+
+        let store = &self.imp().store;
+        let in_use = (0..store.n_items()).any(|i| {
+            store
+                .item(i)
+                .and_downcast::<Song>()
+                .is_some_and(|s| s.has_cover(&uuid))
+        });
+
+        if !in_use {
+            CoverCache::global().lock().unwrap().remove(&uuid);
         }
     }
 

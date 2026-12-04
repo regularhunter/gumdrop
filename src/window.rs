@@ -23,7 +23,7 @@ use crate::{
     i18n::{i18n, i18n_f, ni18n_f, ni18n_k},
     library::{scanner, LibraryDB},
     lastfm_dialog::LastfmDialog,
-    library_view::{LibraryView, QueueAction},
+    library_view::{self, LibraryView, QueueAction},
     playback_control::PlaybackControl,
     queue_view::QueueView,
     queue_row::QueueRow,
@@ -119,6 +119,7 @@ mod imp {
         pub notify_cover_id: RefCell<Option<glib::SignalHandlerId>>,
         pub notify_nsongs_id: RefCell<Option<glib::SignalHandlerId>>,
         pub notify_current_id: RefCell<Option<glib::SignalHandlerId>>,
+        pub notify_repeat_mode_id: RefCell<Option<glib::SignalHandlerId>>,
         pub notify_peaks_id: RefCell<Option<glib::SignalHandlerId>>,
     }
 
@@ -303,6 +304,7 @@ mod imp {
                 notify_cover_id: RefCell::new(None),
                 notify_nsongs_id: RefCell::new(None),
                 notify_current_id: RefCell::new(None),
+                notify_repeat_mode_id: RefCell::new(None),
                 notify_peaks_id: RefCell::new(None),
             }
         }
@@ -681,10 +683,26 @@ impl Window {
         for view in self.library_views() {
             view.reload();
         }
+        self.prune_library_covers();
 
         if self.imp().main_stack.visible_child_name().as_deref() == Some("initial-view") {
             self.set_initial_state();
         }
+    }
+
+    fn prune_library_covers(&self) {
+        let db = match self.library() {
+            Some(db) => db,
+            None => return,
+        };
+
+        glib::spawn_future_local(async move {
+            match gio::spawn_blocking(move || library_view::prune_cover_cache(&db)).await {
+                Ok(Ok(())) => (),
+                Ok(Err(e)) => warn!("Unable to prune the library cover cache: {}", e),
+                Err(_) => warn!("Pruning the library cover cache panicked"),
+            }
+        });
     }
 
     fn queue_tracks(&self, paths: Vec<PathBuf>, action: QueueAction) {
@@ -1310,7 +1328,7 @@ impl Window {
             );
             self.imp().notify_nsongs_id.replace(Some(notify_nsongs_id));
 
-            queue.connect_notify_local(
+            let notify_repeat_mode_id = queue.connect_notify_local(
                 Some("repeat-mode"),
                 clone!(
                     #[weak(rename_to = win)]
@@ -1322,6 +1340,9 @@ impl Window {
                     }
                 ),
             );
+            self.imp()
+                .notify_repeat_mode_id
+                .replace(Some(notify_repeat_mode_id));
 
             let notify_current_id = queue.connect_notify_local(
                 Some("current"),
@@ -1357,6 +1378,9 @@ impl Window {
                 queue.disconnect(id);
             }
             if let Some(id) = self.imp().notify_current_id.take() {
+                queue.disconnect(id);
+            }
+            if let Some(id) = self.imp().notify_repeat_mode_id.take() {
                 queue.disconnect(id);
             }
         }
@@ -1532,6 +1556,7 @@ impl Window {
             window.unbind_queue();
             window.unbind_state();
             window.unbind_waveform();
+            window.remove_provider();
 
             glib::Propagation::Proceed
         });
@@ -1910,6 +1935,12 @@ impl Window {
         let imp = self.imp();
         if let Some(display) = gdk::Display::default() {
             gtk::style_context_add_provider_for_display(&display, &imp.provider, 400);
+        }
+    }
+
+    fn remove_provider(&self) {
+        if let Some(display) = gdk::Display::default() {
+            gtk::style_context_remove_provider_for_display(&display, &self.imp().provider);
         }
     }
 

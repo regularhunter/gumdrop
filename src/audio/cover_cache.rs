@@ -221,6 +221,10 @@ impl CoverCache {
         }
     }
 
+    pub fn remove(&mut self, uuid: &str) {
+        self.entries.remove(uuid);
+    }
+
     pub fn clear(&mut self) {
         self.entries.clear();
     }
