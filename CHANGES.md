@@ -2,9 +2,10 @@
 
 All notable changes to this project will be documented in this file.
 
-## 0.4.0 - 2026-12-02
+## 0.4.0 - 2026-12-04
 
 - Last.fm support (now requires network permissions)
+- Fix reference cycles in queue, cover art cache, and window close/open
 
 ## 0.3.5 - 2026-11-22
 
