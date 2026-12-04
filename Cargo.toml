@@ -5,7 +5,7 @@
 [package]
 name = "gumdrop"
 authors = ["Hunter Wardlaw <wardlawhunter@gmail.com>"]
-version = "0.1.0"
+version = "0.4.0"
 edition = "2018"
 
 [dependencies]
@@ -28,9 +28,9 @@ async-channel = "2.2.0"
 futures = "0.3"
 rustfm-scrobble = "1.1.1"
 oo7 = { version = "0.5", default-features = false, features = ["async-std", "native_crypto"] }
-rusqlite = { version = "0.35.0", features = ["functions"] }
+rusqlite = { version = "0.43.0", features = ["functions"] }
 r2d2 = "0.8.10"
-r2d2_sqlite = "0.28.0"
+r2d2_sqlite = "0.38.0"
 
 [target.'cfg(any(target_os = "linux", target_os = "freebsd"))'.dependencies]
 ashpd = {version = "0.12", default-features = false, features = ["gtk4", "async-std"]}
