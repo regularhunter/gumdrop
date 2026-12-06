@@ -4,7 +4,7 @@
   <metadata_license>CC0-1.0</metadata_license>
   <project_license>GPL-3.0-or-later</project_license>
   <name>Gumdrop</name>
-  <summary>Plays music.</summary>
+  <summary>Music player and library browser</summary>
   <description>
     <p>
       Gumdrop is a fast and simple music player. It is intended for users that
