@@ -13,6 +13,8 @@
     <p>Current features:</p>
     <ul>
       <li>Persistent library organization</li>
+      <li>Last.fm connectivity</li>
+      <li>m3u playlist support</li>
       <li>Adaptive UI</li>
       <li>UI recoloring using the album art</li>
       <li>Drag and drop support to queue songs</li>
