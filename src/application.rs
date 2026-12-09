@@ -291,7 +291,7 @@ impl Application {
             .application_name("Gumdrop")
             .developer_name("Hunter Wardlaw")
             .version(VERSION)
-            .developers(vec!["Hunter Wardlaw",  "Emmanuele Bassi", "Emmett de St. Croix"])
+            .developers(vec!["Hunter Wardlaw",  "Emmanuele Bassi", "Emmeline de St. Croix"])
             .copyright("© 2025 Hunter Wardlaw")
             .website("https://github.com/regularhunter/gumdrop")
             .issue_url("https://github.com/regularhunter/gumdrop/issues")
