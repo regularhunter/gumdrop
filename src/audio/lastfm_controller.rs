@@ -6,7 +6,7 @@ use std::{
     time::{SystemTime, UNIX_EPOCH},
 };
 
-use rustfm_scrobble::Scrobble;
+use rustfm_scrobble_proxy::Scrobble;
 
 use crate::{
     audio::{Controller, PlaybackState, RepeatMode, Song},
@@ -38,7 +38,7 @@ impl Track {
     }
 
     fn scrobble(&self) -> Scrobble {
-        Scrobble::new(&self.artist, &self.title, &self.album)
+        Scrobble::new(&self.artist, &self.title, Some(&self.album))
     }
 }
 
