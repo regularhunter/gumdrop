@@ -661,7 +661,7 @@ impl Window {
         dialog.add_response("clear", &i18n("_Clear"));
         dialog.set_response_appearance("clear", adw::ResponseAppearance::Destructive);
 
-        if dialog.choose_future(self).await != "clear" {
+        if dialog.choose_future(Some(self)).await != "clear" {
             return;
         }
 
