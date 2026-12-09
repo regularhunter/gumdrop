@@ -67,7 +67,7 @@
     <control>touch</control>
   </recommends>
   <releases>
-    <release version="0.4.0" date="2026-12-04">
+    <release version="0.4.0" date="2026-12-09">
       <description>
         <ul>
           <li>Add Last.fm support (now requires network permissions)</li>
