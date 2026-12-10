@@ -16,7 +16,6 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Gtranslator 48.0\n"
 
 #: data/io.github.regularhunter.Gumdrop.desktop.in.in:2
 #: data/io.github.regularhunter.Gumdrop.metainfo.xml.in.in:6
@@ -25,7 +24,7 @@ msgstr "Gumdrop"
 
 #: data/io.github.regularhunter.Gumdrop.desktop.in.in:3
 msgid "Music Player"
-msgstr "Reproductor de música"
+msgstr ""
 
 #. Translators: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
 #: data/io.github.regularhunter.Gumdrop.desktop.in.in:11
@@ -41,11 +40,10 @@ msgid ""
 "Gumdrop is a fast and simple music player. It is intended for users that "
 "want to listen to large, local music libraries."
 msgstr ""
-""
 
 #: data/io.github.regularhunter.Gumdrop.metainfo.xml.in.in:13
 msgid "Current features:"
-msgstr "Características actuales"
+msgstr ""
 
 #: data/io.github.regularhunter.Gumdrop.metainfo.xml.in.in:15
 msgid "Persistent library organization"
