@@ -29,8 +29,8 @@ msgstr "Reproductor de música"
 
 #. Translators: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
 #: data/io.github.regularhunter.Gumdrop.desktop.in.in:11
-msgid "music;player;media;audio;playlist;"
-msgstr "música;sonido;reproductor;medio;lista;reproducción;"
+msgid "music;player;media;audio;playlists;queue;library;artists;albums;"
+msgstr ""
 
 #: data/io.github.regularhunter.Gumdrop.metainfo.xml.in.in:7
 msgid "Music player and library browser"
