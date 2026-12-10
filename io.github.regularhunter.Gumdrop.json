@@ -40,7 +40,7 @@
                 {
                     "type" : "git",
                     "url" : "https://github.com/regularhunter/gumdrop.git",
-                    "commit" : "f856bc2ebb890f1ead6045a3b5db6a34194e48de"
+                    "commit" : "65dcae51cc3eacd8d8e91053a37115aee6de45a8"
                 }
             ]
         }
