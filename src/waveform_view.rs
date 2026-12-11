@@ -379,7 +379,7 @@ impl WaveformView {
         drag_gesture.set_name(Some("waveform-drag"));
         drag_gesture.set_button(0);
         drag_gesture.connect_drag_begin(clone!(
-            #[strong(rename_to = this)]
+            #[weak(rename_to = this)]
             self,
             move |gesture, start_x, _| {
                 if !this.has_focus() {
@@ -390,7 +390,7 @@ impl WaveformView {
             }
         ));
         drag_gesture.connect_drag_update(clone!(
-            #[strong(rename_to = this)]
+            #[weak(rename_to = this)]
             self,
             move |gesture, offset_x, _| {
                 if !this.has_focus() {
@@ -405,7 +405,7 @@ impl WaveformView {
         let motion_gesture = gtk::EventControllerMotion::new();
         motion_gesture.set_name(Some("waveform-motion"));
         motion_gesture.connect_motion(clone!(
-            #[strong(rename_to = this)]
+            #[weak(rename_to = this)]
             self,
             move |_, x, _| {
                 let width = this.width() as f64;
@@ -415,7 +415,7 @@ impl WaveformView {
             }
         ));
         motion_gesture.connect_leave(clone!(
-            #[strong(rename_to = this)]
+            #[weak(rename_to = this)]
             self,
             move |_| {
                 this.imp().hover_position.replace(None);
@@ -427,7 +427,7 @@ impl WaveformView {
         let key_controller = gtk::EventControllerKey::new();
         key_controller.set_name(Some("waveform-key"));
         key_controller.connect_key_released(clone!(
-            #[strong(rename_to = this)]
+            #[weak(rename_to = this)]
             self,
             move |_, keyval, _, _| {
                 let delta = match keyval {
@@ -496,8 +496,10 @@ impl WaveformView {
         self.imp().first_frame_time.set(None);
 
         let tick_id = self.add_tick_callback(clone!(
-            #[strong(rename_to = this)]
+            #[weak(rename_to = this)]
             self,
+            #[upgrade_or]
+            glib::ControlFlow::Break,
             move |_, clock| {
                 let frame_time = clock.frame_time();
                 if let Some(first_frame_time) = this.imp().first_frame_time.get() {

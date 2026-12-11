@@ -6,7 +6,7 @@ use std::{collections::HashMap, sync::mpsc, sync::Mutex, thread};
 use gtk::prelude::*;
 use log::{debug, warn};
 use once_cell::sync::Lazy;
-use rustfm_scrobble::{Scrobble, Scrobbler};
+use rustfm_scrobble_proxy::{Scrobble, Scrobbler};
 
 use crate::{
     config::{APPLICATION_ID, LASTFM_API_KEY, LASTFM_API_SECRET},

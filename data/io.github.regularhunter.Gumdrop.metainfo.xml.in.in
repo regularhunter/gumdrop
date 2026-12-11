@@ -4,7 +4,7 @@
   <metadata_license>CC0-1.0</metadata_license>
   <project_license>GPL-3.0-or-later</project_license>
   <name>Gumdrop</name>
-  <summary>Plays music.</summary>
+  <summary>Music player and library browser</summary>
   <description>
     <p>
       Gumdrop is a fast and simple music player. It is intended for users that
@@ -13,6 +13,8 @@
     <p>Current features:</p>
     <ul>
       <li>Persistent library organization</li>
+      <li>Last.fm connectivity</li>
+      <li>m3u playlist support</li>
       <li>Adaptive UI</li>
       <li>UI recoloring using the album art</li>
       <li>Drag and drop support to queue songs</li>
@@ -65,11 +67,12 @@
     <control>touch</control>
   </recommends>
   <releases>
-    <release version="0.4.0" date="2026-12-02">
+    <release version="0.4.0" date="2026-12-09">
       <description>
         <ul>
-          <li>Add right-click menu in queue for individual song removal</li>
-          <li>Code cleaup</li>
+          <li>Add Last.fm support (now requires network permissions)</li>
+          <li>Fix reference cycles in queue, cover art cache, and window close/open</li>
+          <li>Update to rust 2024</li>
         </ul>
       </description>
     </release>

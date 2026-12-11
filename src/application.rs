@@ -87,7 +87,6 @@ mod imp {
             obj.set_accels_for_action("win.previous", &["<primary>b"]);
             obj.set_accels_for_action("win.next", &["<primary>n"]);
             obj.set_accels_for_action("win.play", &["<primary>p"]);
-            obj.set_accels_for_action("win.copy", &["<primary>c"]);
         }
     }
 
@@ -291,7 +290,7 @@ impl Application {
             .application_name("Gumdrop")
             .developer_name("Hunter Wardlaw")
             .version(VERSION)
-            .developers(vec!["Hunter Wardlaw",  "Emmanuele Bassi", "Emmett de St. Croix"])
+            .developers(vec!["Hunter Wardlaw",  "Emmanuele Bassi", "Emmeline de St. Croix"])
             .copyright("© 2025 Hunter Wardlaw")
             .website("https://github.com/regularhunter/gumdrop")
             .issue_url("https://github.com/regularhunter/gumdrop/issues")

@@ -1,8 +1,8 @@
 # List of source files containing translatable strings.
 # Please keep this file sorted alphabetically.
-data/org.gnome.Gumdrop.desktop.in.in
-data/org.gnome.Gumdrop.gschema.xml
-data/org.gnome.Gumdrop.metainfo.xml.in.in
+data/io.github.regularhunter.Gumdrop.desktop.in.in
+data/io.github.regularhunter.Gumdrop.gschema.xml
+data/io.github.regularhunter.Gumdrop.metainfo.xml.in.in
 src/audio/inhibit_controller.rs
 src/audio/song.rs
 src/gtk/help-overlay.ui

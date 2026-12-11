@@ -170,7 +170,7 @@ impl QueueRow {
 
     fn init_widgets(&self) {
         self.imp().selected_button.connect_active_notify(clone!(
-            #[strong(rename_to = this)]
+            #[weak(rename_to = this)]
             self,
             move |button| {
                 if let Some(ref song) = *this.imp().song.borrow() {
