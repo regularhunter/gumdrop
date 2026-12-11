@@ -7,17 +7,19 @@
   <summary>Music player and library browser</summary>
   <description>
     <p>
-      Gumdrop is a fast and simple music player. It is intended for users that
-      want to listen to large, local music libraries.
+      Gumdrop is a lean gtk4 music player written in rust that uses gstreamer
+      for audio playback. It is intended for users that want to listen to
+      large, local music libraries.
     </p>
     <p>Current features:</p>
     <ul>
       <li>Persistent library organization</li>
       <li>Last.fm connectivity</li>
       <li>m3u playlist support</li>
+      <li>Gapless playback</li>
+      <li>ReplayGain</li>
       <li>Adaptive UI</li>
       <li>UI recoloring using the album art</li>
-      <li>Drag and drop support to queue songs</li>
       <li>Shuffle and repeat</li>
       <li>MPRIS integration</li>
     </ul>
