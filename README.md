@@ -3,7 +3,8 @@ Gumdrop
 
 <img src="data/icons/hicolor/scalable/apps/io.github.regularhunter.Gumdrop.svg">
 
-Fast gtk4 music player written in rust. Forked from [Amberol](https://gitlab.gnome.org/World/amberol).
+Gumdrop is a fast gtk4 music player written in rust. It uses gstreamer for gapless audio playback 
+with ReplayGain support. Forked from [Amberol](https://gitlab.gnome.org/World/amberol).
 
 ![Application screenshot](data/screenshots/gumdrop.png)
 
