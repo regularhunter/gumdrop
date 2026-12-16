@@ -1,5 +1,5 @@
 # Spanish translation for Gumdrop.
-# Copyright (C) 2026 Gumdrop's COPYRIGHT HOLDER
+# Copyright (C) 2026 Deimos Hall <deimoshall.dev@proton.me>
 # This file is distributed under the same license as the Gumdrop package.
 # Deimos Hall <deimoshall.dev@proton.me>, 2026
 #
