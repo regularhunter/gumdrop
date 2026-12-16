@@ -1,0 +1,1026 @@
+#
+# Deimos Hall <deimoshall.dev@proton.me>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: unnamed project\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 11:11-0600\n"
+"PO-Revision-Date: 2026-12-11 21:16-0600\n"
+"Last-Translator: Deimos Hall <deimoshall.dev@proton.me>\n"
+"Language-Team: Spanish\n"
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Gtranslator 50.0\n"
+
+#: data/io.github.regularhunter.Gumdrop.desktop.in.in:2
+#: data/io.github.regularhunter.Gumdrop.metainfo.xml.in.in:6
+msgid "Gumdrop"
+msgstr "Gumdrop"
+
+#: data/io.github.regularhunter.Gumdrop.desktop.in.in:3
+msgid "Music Player"
+msgstr "Reproductor de Música"
+
+#. Translators: Search terms to find in this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
+#: data/io.github.regularhunter.Gumdrop.desktop.in.in:11
+msgid "music;player;media;audio;playlist;queue;library;artist;album;song;"
+msgstr ""
+"música;reproductor;multimedia;audio;lista de "
+"producción;cola;biblioteca;artista;álbum;canción;"
+
+#: data/io.github.regularhunter.Gumdrop.metainfo.xml.in.in:7
+msgid "Music player and library browser"
+msgstr "Reproductor de música y navegador de biblioteca"
+
+#: data/io.github.regularhunter.Gumdrop.metainfo.xml.in.in:9
+msgid ""
+"Gumdrop is a fast and simple music player. It is intended for users that "
+"want to listen to large, local music libraries."
+msgstr ""
+"Gumdrop es un reproductor de música rápido y simple. Esta pensado para "
+"usuarios que quieren escuchar largas bibliotecas de música local."
+
+#: data/io.github.regularhunter.Gumdrop.metainfo.xml.in.in:13
+msgid "Current features:"
+msgstr "Características actuales:"
+
+#: data/io.github.regularhunter.Gumdrop.metainfo.xml.in.in:15
+msgid "Persistent library organization"
+msgstr "Organización de biblioteca persistente"
+
+#: data/io.github.regularhunter.Gumdrop.metainfo.xml.in.in:16
+msgid "Last.fm connectivity"
+msgstr "Conectividad con Last.fm"
+
+#: data/io.github.regularhunter.Gumdrop.metainfo.xml.in.in:17
+#: data/io.github.regularhunter.Gumdrop.metainfo.xml.in.in:120
+msgid "m3u playlist support"
+msgstr "Soporte de listas de reproducción m3u"
+
+#: data/io.github.regularhunter.Gumdrop.metainfo.xml.in.in:18
+msgid "Adaptive UI"
+msgstr "Interfaz de usuario adaptativa"
+
+#: data/io.github.regularhunter.Gumdrop.metainfo.xml.in.in:19
+msgid "UI recoloring using the album art"
+msgstr "Recoloreo de la interfaz basado en la portada del álbum"
+
+#: data/io.github.regularhunter.Gumdrop.metainfo.xml.in.in:20
+msgid "Drag and drop support to queue songs"
+msgstr "Soporte de arrastrar y soltar para encolar canciones"
+
+#: data/io.github.regularhunter.Gumdrop.metainfo.xml.in.in:21
+msgid "Shuffle and repeat"
+msgstr "Aleatoriedad y repetición"
+
+#: data/io.github.regularhunter.Gumdrop.metainfo.xml.in.in:22
+msgid "MPRIS integration"
+msgstr "Integración con MPRIS"
+
+#: data/io.github.regularhunter.Gumdrop.metainfo.xml.in.in:53
+#: data/io.github.regularhunter.Gumdrop.metainfo.xml.in.in:55
+msgid "Hunter Wardlaw"
+msgstr "Hunter Wardlaw"
+
+#: data/io.github.regularhunter.Gumdrop.metainfo.xml.in.in:73
+msgid "Add Last.fm support (now requires network permissions)"
+msgstr "Se agrega soporte de Last.fm (ahora require permisos de red)"
+
+#: data/io.github.regularhunter.Gumdrop.metainfo.xml.in.in:74
+msgid "Fix reference cycles in queue, cover art cache, and window close/open"
+msgstr ""
+"Se corrigen los ciclos de referencia en cola, caché en las portadas de álbum "
+"y el cierre/apertura de la ventana"
+
+#: data/io.github.regularhunter.Gumdrop.metainfo.xml.in.in:75
+msgid "Update to rust 2024"
+msgstr "Actualización a rust 2024"
+
+#: data/io.github.regularhunter.Gumdrop.metainfo.xml.in.in:82
+msgid "Add right-click menu in queue for individual song removal"
+msgstr ""
+"Se agrega el menu de click derecho en la cola para eliminar canciones "
+"individuales"
+
+#: data/io.github.regularhunter.Gumdrop.metainfo.xml.in.in:83
+msgid "Code cleaup"
+msgstr "Limpieza de código"
+
+#: data/io.github.regularhunter.Gumdrop.metainfo.xml.in.in:90
+msgid ""
+"'Play Album/Playlist' buttons now re-queue album/playlist if not already set"
+msgstr ""
+"Los botones de 'Reproducir Álbum/Lista de Reproducción' ahora re-encolan el "
+"álbum/lista de reproducción si no esta ya configurado"
+
+#: data/io.github.regularhunter.Gumdrop.metainfo.xml.in.in:97
+msgid "Update landing page text"
+msgstr "Se actualiza el texto de la página de inicio"
+
+#: data/io.github.regularhunter.Gumdrop.metainfo.xml.in.in:104
+msgid "Style sidebar when collapsed"
+msgstr "Da estilo a la barra lateral cuando está colapsada"
+
+#: data/io.github.regularhunter.Gumdrop.metainfo.xml.in.in:111
+msgid "Change 'Queue Track' UI label to 'Queue Song'"
+msgstr ""
+"Se cambia la etiqueta en la iterfaz de 'Encolar pista' a 'Encolar Canción'"
+
+#: data/io.github.regularhunter.Gumdrop.metainfo.xml.in.in:112
+msgid ""
+"Properly style currently playing track when opening playlist containing it"
+msgstr ""
+"Se da estilo correctamente a la pista en reproducción actual al abrir la "
+"lista de reproducción que la contiene"
+
+#: data/io.github.regularhunter.Gumdrop.metainfo.xml.in.in:113
+msgid "If the chosen song is already queued, jump to it instead of re-queuing"
+msgstr ""
+"Salta la canción en lugar de re-encolarla si ya se encuentra seleccionada en "
+"la cola"
+
+#: data/io.github.regularhunter.Gumdrop.metainfo.xml.in.in:121
+msgid ""
+"Distinguish albums by the same artist with the same name but different year"
+msgstr ""
+"Se distinguen los álbumes del mismo artista con el mismo nombre pero de "
+"diferente año"
+
+#: data/io.github.regularhunter.Gumdrop.metainfo.xml.in.in:122
+msgid "Various text formatting changes in library sidebar"
+msgstr "Varios cambios de formato de texto en la biblioteca lateral"
+
+#: data/io.github.regularhunter.Gumdrop.metainfo.xml.in.in:123
+msgid "Currently playing track in library sidebar is now bold"
+msgstr ""
+"La pista en reproducción en la biblioteca lateral ahora aparece en negrita"
+
+#: data/io.github.regularhunter.Gumdrop.metainfo.xml.in.in:124
+msgid ""
+"Show empty library page when clearing library and artist album page is open"
+msgstr ""
+"Se muestra la página de biblioteca vacía al vaciar la biblioteca y la página "
+"del artista del álbum esta abierta"
+
+#: data/io.github.regularhunter.Gumdrop.metainfo.xml.in.in:125
+msgid "Adjust large cover art window sizing threshold"
+msgstr ""
+"Se ajustan los límites del tamaño de la ventana para portadas de álbum muy "
+"grandes"
+
+#: data/io.github.regularhunter.Gumdrop.metainfo.xml.in.in:126
+msgid "Add support for webp cover art"
+msgstr "Se agrega soporte para portadas de álbum webp"
+
+#: data/io.github.regularhunter.Gumdrop.metainfo.xml.in.in:127
+msgid "Display bitrate info for lossy tracks"
+msgstr "Se muestra la información de bitrate para las pistas con pérdida"
+
+#: data/io.github.regularhunter.Gumdrop.metainfo.xml.in.in:128
+msgid "Change 'Add Folder/Song' UI labels to 'Queue Folder/Track'"
+msgstr ""
+"Se cambian las etiquetas en la interfaz de 'Agregar Carpeta/Canción' a "
+"'Encolar Carpeta/Pista'"
+
+#: data/io.github.regularhunter.Gumdrop.metainfo.xml.in.in:135
+msgid "Add rescan library shortcut (Ctrl+R)"
+msgstr "Se agrega atajo para reescanear la biblioteca (Ctrl+R)"
+
+#: data/io.github.regularhunter.Gumdrop.metainfo.xml.in.in:136
+msgid "Find new tracks during rescan, not just removed tracks"
+msgstr ""
+"Se encuentran nuevas pistas durante el reescaneo, no solamente las pistas "
+"eliminadas"
+
+#: data/io.github.regularhunter.Gumdrop.metainfo.xml.in.in:137
+msgid "Optimize library scan by only computing album artists once"
+msgstr ""
+"Se optimiza el escaneo de la biblioteca al solo calcular los artistas de "
+"álbum una vez"
+
+#: data/io.github.regularhunter.Gumdrop.metainfo.xml.in.in:138
+msgid "Combine 'Various Artists' entries in library"
+msgstr "Se combinan las entradas 'Varios Artistas' en la biblioteca"
+
+#: data/io.github.regularhunter.Gumdrop.metainfo.xml.in.in:139
+msgid "Sort 'Various Artists' and 'Unknown Artists' alphabetically"
+msgstr ""
+"Se clasifican 'Varios Artistas' y 'Artistas Desconocidos' alfabéticamente"
+
+#: data/io.github.regularhunter.Gumdrop.metainfo.xml.in.in:140
+msgid "Share cover art cache between sidebar views (artists, albums, queue)"
+msgstr ""
+"Se comparte la cache de la portada de álbum entre las vistas laterales "
+"(artistas, álbums, cola)"
+
+#: data/io.github.regularhunter.Gumdrop.metainfo.xml.in.in:141
+msgid "Display audio format information (File format, Bit-depth, Sample rate)"
+msgstr ""
+"Se muestra información del formato de audio (Formato de archivo, profundidad "
+"de bits, frecuencia de muestreo)"
+
+#: data/io.github.regularhunter.Gumdrop.metainfo.xml.in.in:142
+msgid "Display larger cover art"
+msgstr "Se muestran portadas de álbum más grandes"
+
+#: data/io.github.regularhunter.Gumdrop.metainfo.xml.in.in:143
+msgid "Add MPRIS volume control support"
+msgstr "Se agrega soporte del control de volumen MPRIS"
+
+#: data/io.github.regularhunter.Gumdrop.metainfo.xml.in.in:144
+msgid "Replace deprecated dark-style.css with media queries"
+msgstr "Se reemplaza el obsoleto dark-style.css con media queries"
+
+#: data/io.github.regularhunter.Gumdrop.metainfo.xml.in.in:151
+msgid "First public release!"
+msgstr "¡Primer lanzamiento público!"
+
+#: data/io.github.regularhunter.Gumdrop.metainfo.xml.in.in:152
+msgid "Implement sqlite database backend for persistent music libraries"
+msgstr ""
+"Se implementa una base de datos sqlite en el backend para bibliotecas de "
+"música persistente"
+
+#: data/io.github.regularhunter.Gumdrop.metainfo.xml.in.in:153
+msgid "Add UI elements to browse new persistent library database"
+msgstr ""
+"Se agregan elementos a la interfaz para explorar la nueva biblioteca de base "
+"de datos persistente"
+
+#: data/io.github.regularhunter.Gumdrop.metainfo.xml.in.in:154
+msgid "Forked from Amberol."
+msgstr "Derivado de Amberol."
+
+#: src/audio/inhibit_controller.rs:40
+msgid "Playback in progress"
+msgstr "Reproducción en curso"
+
+#. Translators: the `{}` must be left unmodified;
+#. it will be expanded to the bit depth, e.g. "16-bit"
+#: src/audio/song.rs:248
+#, rust-format
+msgid "{}-bit"
+msgstr "{} bits"
+
+#. Show bitrate for lossy formats
+#: src/audio/song.rs:255
+#, rust-format
+msgid "{} kbps"
+msgstr "{} kbps"
+
+#. Translators: the `{}` must be left unmodified;
+#. it will be expanded to the sample rate, e.g. "44.1 kHz"
+#: src/audio/song.rs:263
+#, rust-format
+msgid "{} kHz"
+msgstr "{} kHz"
+
+#: src/audio/song.rs:398
+msgid "Unknown artist"
+msgstr "Artista desconocido"
+
+#: src/audio/song.rs:405
+msgid "Unknown title"
+msgstr "Título desconocido"
+
+#: src/audio/song.rs:412
+msgid "Unknown album"
+msgstr "Álbum desconocido"
+
+#: src/gtk/help-overlay.ui:11
+msgctxt "shortcut window"
+msgid "General"
+msgstr "General"
+
+#: src/gtk/help-overlay.ui:14
+msgctxt "shortcut window"
+msgid "Toggle primary menu"
+msgstr "Mostrar/ocultar el menú principal"
+
+#: src/gtk/help-overlay.ui:20
+msgctxt "shortcut window"
+msgid "Show shortcuts"
+msgstr "Mostrar atajos"
+
+#: src/gtk/help-overlay.ui:26
+msgctxt "shortcut window"
+msgid "Quit"
+msgstr "Salir"
+
+#: src/gtk/help-overlay.ui:34
+msgctxt "shortcut window"
+msgid "Queue"
+msgstr "Cola"
+
+#: src/gtk/help-overlay.ui:37
+msgctxt "shortcut window"
+msgid "Add a song to the queue"
+msgstr "Agregar una canción a la cola"
+
+#: src/gtk/help-overlay.ui:43
+msgctxt "shortcut window"
+msgid "Add a folder to the queue"
+msgstr "Agregar una carpeta a la cola"
+
+#: src/gtk/help-overlay.ui:49
+msgctxt "shortcut window"
+msgid "Clear the queue"
+msgstr "Limpiar la cola"
+
+#: src/gtk/help-overlay.ui:55
+msgctxt "shortcut window"
+msgid "Toggle the library and queue pane"
+msgstr "Mostrar/ocultar la biblioteca y el panel de la cola"
+
+#: src/gtk/help-overlay.ui:61
+msgctxt "shortcut window"
+msgid "Toggle shuffling songs"
+msgstr "Activar/desactivar canciones aleatorias"
+
+#: src/gtk/help-overlay.ui:69
+msgctxt "shortcut window"
+msgid "Playback"
+msgstr "Reproducción"
+
+#: src/gtk/help-overlay.ui:72
+msgctxt "shortcut window"
+msgid "Toggle play/pause"
+msgstr "Alternar reproducir/pausar"
+
+#: src/gtk/help-overlay.ui:78
+msgctxt "shortcut window"
+msgid "Previous song"
+msgstr "Canción anterior"
+
+#: src/gtk/help-overlay.ui:84
+msgctxt "shortcut window"
+msgid "Next song"
+msgstr "Siguiente canción"
+
+#: src/gtk/help-overlay.ui:90
+msgctxt "shortcut window"
+msgid "Seek backwards in the current song"
+msgstr "Retroceder en la cación actual"
+
+#: src/gtk/help-overlay.ui:96
+msgctxt "shortcut window"
+msgid "Seek forward in the current song"
+msgstr "Avanzar en la canción actual"
+
+#: src/gtk/lastfm-dialog.ui:32
+msgid "Sign in to scrobble played songs to your Last.fm account"
+msgstr ""
+"Inicia sesión para registrar tus caciones reproducidas en tu cuenta de "
+"Last.fm"
+
+#: src/gtk/lastfm-dialog.ui:44
+msgid "Username"
+msgstr "Nombre de usuario"
+
+#: src/gtk/lastfm-dialog.ui:50
+msgid "Password"
+msgstr "Contraseña"
+
+#: src/gtk/lastfm-dialog.ui:67 src/lastfm_dialog.rs:173
+msgid "_Connect"
+msgstr "_Conectar"
+
+#: src/gtk/lastfm-dialog.ui:88
+msgid "Connected to Last.fm"
+msgstr "Conectado a Last.fm"
+
+#: src/gtk/lastfm-dialog.ui:105
+msgid "_Disconnect"
+msgstr "_Desconectar"
+
+#: src/gtk/lastfm-dialog.ui:131
+msgid "Last.fm is Unavailable"
+msgstr "Last.fm no esta disponible"
+
+#: src/gtk/lastfm-dialog.ui:132
+msgid "This version of Gumdrop was built without a Last.fm API key"
+msgstr "Esta versión de Gumrop fue creada sin una llave API de Last.fm"
+
+#: src/gtk/library-row.ui:37 src/gtk/queue-row.ui:27
+msgctxt "a11y"
+msgid "No cover available"
+msgstr "Portada no disponible"
+
+#: src/gtk/library-view.ui:21
+msgid "Search the Library"
+msgstr "Buscar en la biblioteca"
+
+#: src/gtk/library-view.ui:52
+msgid "Close the Library"
+msgstr "Cerrar la biblioteca"
+
+#: src/gtk/library-view.ui:61
+msgid "Search artists, albums, and songs"
+msgstr "Buscar artistas, álbums y canciones"
+
+#: src/gtk/library-view.ui:64 src/gtk/queue-view.ui:66
+msgctxt "a11y"
+msgid "Search"
+msgstr "Buscar"
+
+#: src/gtk/library-view.ui:65
+msgctxt "a11y"
+msgid "Type to search the library"
+msgstr "Escribe para buscar en la biblioteca"
+
+#: src/gtk/library-view.ui:80
+msgid "Your Library is Empty"
+msgstr "Tu biblioteca esta vacía"
+
+#: src/gtk/library-view.ui:81
+msgid "Songs you add to the queue are saved in your library"
+msgstr "Las canciones que agregas a la cola son guardadas en tu biblioteca"
+
+#: src/gtk/library-view.ui:84 src/gtk/window.ui:52
+msgid "Add Folder"
+msgstr "Agregar Carpeta"
+
+#: src/gtk/library-view.ui:152
+msgctxt "a11y"
+msgid "Search results"
+msgstr "Buscar resultados"
+
+#: src/gtk/library-view.ui:169
+msgid "No Playlists"
+msgstr "Sin Listas de Reproducción"
+
+#: src/gtk/library-view.ui:170
+msgid "Playlist files (.m3u) in your library show up here"
+msgstr "Los archivos (.m3u) de la lista de reproducción se muestran aquí"
+
+#: src/gtk/library-view.ui:184
+msgid "No Results Found"
+msgstr "Resultados no encontrados"
+
+#: src/gtk/library-view.ui:185
+msgid "Try a different search"
+msgstr "Intenta una búsqueda diferente"
+
+#: src/gtk/library-view.ui:207 src/gtk/window.ui:212 src/library_view.rs:286
+#: src/library_view.rs:444
+msgid "Albums"
+msgstr "Álbums"
+
+#: src/gtk/library-view.ui:254
+msgctxt "a11y"
+msgid "Albums"
+msgstr "Álbums"
+
+#: src/gtk/library-view.ui:275 src/library_view.rs:446
+msgid "Songs"
+msgstr "Canciones"
+
+#: src/gtk/library-view.ui:306 src/library_view.rs:1099
+msgid "Play Album"
+msgstr "Reproducir Álbum"
+
+#: src/gtk/library-view.ui:329
+msgctxt "a11y"
+msgid "Songs"
+msgstr "Canciones"
+
+#: src/gtk/library-view.ui:368
+msgid "Play Next"
+msgstr "Reproducir Siguiente"
+
+#: src/gtk/library-view.ui:372
+msgid "Add to Queue"
+msgstr "Agregar a la Cola"
+
+#: src/gtk/playback-control.ui:21
+msgid "Play the Previous Song"
+msgstr "Reproducir la Canción Anterior"
+
+#: src/gtk/playback-control.ui:26
+msgctxt "a11y"
+msgid "Skip backwards"
+msgstr "Retroceder"
+
+#: src/gtk/playback-control.ui:35
+msgid "Toggle Play"
+msgstr "Activar/desactivar Reproducción"
+
+#: src/gtk/playback-control.ui:41
+msgctxt "a11y"
+msgid "Toggle play"
+msgstr "Activar/desactivar reproducción"
+
+#: src/gtk/playback-control.ui:50
+msgid "Play the Next Song"
+msgstr "Reproducir la Siguiente Canción"
+
+#: src/gtk/playback-control.ui:55
+msgctxt "a11y"
+msgid "Skip forward"
+msgstr "Avanzar"
+
+#: src/gtk/playback-control.ui:78
+msgid "Toggle Music Browser"
+msgstr "Mostrar/ocultar el Explorador de Música"
+
+#: src/gtk/playback-control.ui:83
+msgctxt "a11y"
+msgid "Toggle library and queue"
+msgstr "Mostrar/ocultar la biblioteca y la cola"
+
+#: src/gtk/playback-control.ui:92
+msgid "Shuffle the Queue"
+msgstr "Mezclar la Cola"
+
+#: src/gtk/playback-control.ui:94
+msgctxt "a11y"
+msgid "Shuffle"
+msgstr "Mezclar"
+
+#: src/gtk/playback-control.ui:113
+msgid "Enable Repeat"
+msgstr "Activar Repetición"
+
+#: src/gtk/playback-control.ui:118
+msgctxt "a11y"
+msgid "Repeat"
+msgstr "Repetir"
+
+#: src/gtk/playback-control.ui:129
+msgid "Main Menu"
+msgstr "Menú Principal"
+
+#: src/gtk/playback-control.ui:135
+msgctxt "a11y"
+msgid "Primary menu"
+msgstr "Menú Primario"
+
+#: src/gtk/playback-control.ui:151
+msgid "Open Directory"
+msgstr "Abrir Carpeta"
+
+#: src/gtk/playback-control.ui:157
+msgid "Queue _Song"
+msgstr "Encolar _Canción"
+
+#: src/gtk/playback-control.ui:161
+msgid "Queue _Folder"
+msgstr "Encolar _Carpeta"
+
+#: src/gtk/playback-control.ui:165
+msgid "Clear Queue"
+msgstr "Limpiar Cola"
+
+#: src/gtk/playback-control.ui:169
+msgid "Rescan Library"
+msgstr "Reescanear Biblioteca"
+
+#: src/gtk/playback-control.ui:173
+msgid "Clear Library"
+msgstr "Limpiar Biblioteca"
+
+#: src/gtk/playback-control.ui:179
+msgid "_Last.fm Login"
+msgstr "_Inicio de Sesión Last.fm"
+
+#: src/gtk/playback-control.ui:185
+msgid "_Match Cover Art"
+msgstr "_Emparejar la Portada del Álbum"
+
+#: src/gtk/playback-control.ui:189
+msgid "_Background Playback"
+msgstr "_Reproducción en Segundo Plano"
+
+#: src/gtk/playback-control.ui:195
+msgid "_ReplayGain"
+msgstr "_ReplayGain"
+
+#: src/gtk/playback-control.ui:197
+msgctxt "replaygain-menu"
+msgid "_Album"
+msgstr "_Álbum"
+
+#: src/gtk/playback-control.ui:202
+msgctxt "replaygain-menu"
+msgid "_Song"
+msgstr "_Canción"
+
+#: src/gtk/playback-control.ui:207
+msgctxt "replaygain-menu"
+msgid "_Disabled"
+msgstr "_Deshabilitado"
+
+#: src/gtk/playback-control.ui:215
+msgid "_Keyboard Shortcuts"
+msgstr "_Atajos de Teclado"
+
+#: src/gtk/playback-control.ui:219
+msgid "_About Gumdrop"
+msgstr "_Acerca de Gumdrop"
+
+#: src/gtk/playback-control.ui:223
+msgid "_Quit"
+msgstr "_Cerrar"
+
+#: src/gtk/queue-row.ui:84
+msgctxt "a11y"
+msgid "Currently playing"
+msgstr "Actualmente reproduciendo"
+
+#: src/gtk/queue-view.ui:14
+msgid "Search Songs in the Queue"
+msgstr "Buscar Canciones en la Cola"
+
+#: src/gtk/queue-view.ui:24 src/gtk/window.ui:236
+msgid "Queue"
+msgstr "Cola"
+
+#: src/gtk/queue-view.ui:46
+msgid "Close the Queue"
+msgstr "Cerrar la Cola"
+
+#: src/gtk/queue-view.ui:54
+msgid "Select Songs in the Queue"
+msgstr "Seleccionar Canciones en la Cola"
+
+#: src/gtk/queue-view.ui:63
+msgid "Search songs"
+msgstr "Busca canciones"
+
+#: src/gtk/queue-view.ui:67
+msgctxt "a11y"
+msgid "Type to search songs"
+msgstr "Escribe para buscar canciones"
+
+#: src/gtk/queue-view.ui:113
+msgid "Select All Songs"
+msgstr "Selecciona Todas las Canciones"
+
+#: src/gtk/queue-view.ui:126
+msgid "Remove Selected Songs"
+msgstr "Elimina las Canciones Seleccionadas"
+
+#: src/gtk/queue-view.ui:147
+msgid "Remove from Queue"
+msgstr "Elimina de la Cola"
+
+#: src/gtk/window.ui:13
+msgid "Drop a song to add it to the queue"
+msgstr "Suelta una canción para agregarla a la cola"
+
+#: src/gtk/window.ui:43
+msgid ""
+"Select a folder to add songs to your library, or drag files from your file "
+"manager to the application window to add songs to the queue"
+msgstr ""
+"Selecciona una carpeta para agregar canciones a tu biblioteca o arrastra "
+"archivos desde tu explorador de archivos a la ventana de la aplicación para "
+"agregar canciones a la cola"
+
+#: src/gtk/window.ui:143
+msgctxt "a11y"
+msgid "Elapsed time"
+msgstr "Tiempo transcurrido"
+
+#: src/gtk/window.ui:155
+msgctxt "a11y"
+msgid "Remaining time"
+msgstr "Tiempo restante"
+
+#: src/gtk/window.ui:200 src/library_view.rs:285 src/library_view.rs:443
+msgid "Artists"
+msgstr "Artistas"
+
+#: src/gtk/window.ui:224 src/library_view.rs:287 src/library_view.rs:445
+msgid "Playlists"
+msgstr "Listas de reproducción"
+
+#. Translators: Replace "translator-credits" with your names, one name per line
+#: src/application.rs:299
+msgid "translator-credits"
+msgstr "Deimos Hall <deimoshall.dev@proton.me>"
+
+#: src/application.rs:311
+msgid "Gumdrop needs to run in the background to play music"
+msgstr "Gumdrop necesita ejecutarse en segundo plano para reproducir música"
+
+#: src/cover_picture.rs:82
+msgid "Cover image"
+msgstr "Imagen de portada"
+
+#: src/lastfm.rs:55
+msgid ""
+"Connected, but the session could not be saved in the keyring, so you will "
+"need to connect again next time"
+msgstr ""
+"Conectado, pero la sesión no se pudo guardar en el llavero, así que tendrás "
+"que conectarte de nuevo la próxima vez"
+
+#. Translators: the `{}` must be left unmodified;
+#. it will be expanded to the Last.fm username
+#: src/lastfm_dialog.rs:145
+#, rust-format
+msgid "Scrobbling as {}"
+msgstr "Haciendo scrobbling como {}"
+
+#: src/lastfm_dialog.rs:171
+msgid "Connecting…"
+msgstr "Conectando…"
+
+#. Translators: the `{}` must be left unmodified;
+#. it will be expanded to the error from Last.fm
+#: src/lastfm_dialog.rs:214
+#, rust-format
+msgid "Unable to sign in: {}"
+msgstr "No se pudo iniciar sesión: {}"
+
+#: src/lastfm_dialog.rs:220
+msgid "Unable to sign in"
+msgstr "No se pudo iniciar sesión"
+
+#: src/library_item.rs:243
+msgid "Unknown Artist"
+msgstr "Artista desconocido"
+
+#: src/library_item.rs:244
+msgid "Various Artists"
+msgstr "Varios artistas"
+
+#: src/library_item.rs:251
+msgid "Unknown Album"
+msgstr "Álbum desconocido"
+
+#. Translators: the `{}` must be left unmodified;
+#. it will be expanded to the number of artists
+#: src/library_item.rs:273
+#, rust-format
+msgid "{} artist"
+msgid_plural "{} artists"
+msgstr[0] "{} artista"
+msgstr[1] "{} artistas"
+
+#. Translators: the `{}` must be left unmodified;
+#. it will be expanded to the number of playlists
+#: src/library_item.rs:284
+#, rust-format
+msgid "{} playlist"
+msgid_plural "{} playlists"
+msgstr[0] "{} lista de reproducción"
+msgstr[1] "{} listas de reproducción"
+
+#. Translators: the `{}` must be left unmodified;
+#. it will be expanded to the number of albums
+#: src/library_item.rs:295
+#, rust-format
+msgid "{} album"
+msgid_plural "{} albums"
+msgstr[0] "{} álbum"
+msgstr[1] "{} álbumes"
+
+#. Translators: the `{}` must be left unmodified;
+#. it will be expanded to the number of songs
+#: src/library_item.rs:306
+#, rust-format
+msgid "{} song"
+msgid_plural "{} songs"
+msgstr[0] "{} canción"
+msgstr[1] "{} canciones"
+
+#: src/library_view.rs:1085
+msgid "Play Playlist"
+msgstr "Reproducir lista de reproducción"
+
+#: src/playback_control.rs:116
+msgid "Do Not Repeat"
+msgstr "No repetir"
+
+#: src/playback_control.rs:120
+msgid "Repeat All Songs"
+msgstr "Repetir todas las canciones"
+
+#: src/playback_control.rs:124
+msgid "Repeat the Current Song"
+msgstr "Repetir la canción actual"
+
+#: src/window.rs:175
+msgid "Audio files"
+msgstr "Archivos de audio"
+
+#: src/window.rs:185
+msgid "_Add Song"
+msgstr "_Agregar Canción"
+
+#: src/window.rs:189
+msgid "Open File"
+msgstr "Abrir Archivo"
+
+#: src/window.rs:194 src/window.rs:216 src/window.rs:576 src/window.rs:2028
+msgid "Unable to access files"
+msgstr "No se pudo acceder a los archivos"
+
+#: src/window.rs:208 src/window.rs:561
+msgid "_Add Folder"
+msgstr "_Agregar Carpeta"
+
+#: src/window.rs:211
+msgid "Open Folder"
+msgstr "Abrir Carpeta"
+
+#: src/window.rs:497
+msgid "Rescanning the library…"
+msgstr "Reescanear la biblioteca…"
+
+#. Translators: the `{}` must be left unmodified;
+#. it will be expanded to the number of songs
+#: src/window.rs:513
+#, rust-format
+msgid "{} song added"
+msgid_plural "{} songs added"
+msgstr[0] "{} canción agregada"
+msgstr[1] "{} canciones agregadas"
+
+#. Translators: the `{}` must be left unmodified;
+#. it will be expanded to the number of songs
+#: src/window.rs:523
+#, rust-format
+msgid "{} song removed"
+msgid_plural "{} songs removed"
+msgstr[0] "{} canción eliminada"
+msgstr[1] "{} canciones eliminadas"
+
+#: src/window.rs:531
+msgid "Library rescanned"
+msgstr "Biblioteca reescaneada"
+
+#. Translators: the `{}` must be left unmodified; it will be
+#. expanded to what changed, e.g. "3 songs added, 1 song removed"
+#: src/window.rs:536
+#, rust-format
+msgid "Library rescanned: {}"
+msgstr "Biblioteca reescaneada: {}"
+
+#: src/window.rs:543
+msgid "Unable to rescan the library"
+msgstr "No se pudo reescanear la biblioteca"
+
+#: src/window.rs:564
+msgid "Add Folder to Library"
+msgstr "Agregar Carpeta a la Biblioteca"
+
+#: src/window.rs:584
+msgid "Adding songs to the library…"
+msgstr "Agregando canciones a la biblioteca…"
+
+#: src/window.rs:603
+msgid "No new songs found"
+msgstr "No se encontraron canciones nuevas"
+
+#. Translators: the `{}` must be left unmodified;
+#. it will be expanded to the number of songs added
+#: src/window.rs:616
+#, rust-format
+msgid "Added one song to the library"
+msgid_plural "Added {} songs to the library"
+msgstr[0] "Se agregó una canción a la biblioteca"
+msgstr[1] "Se agregaron {} canciones a la biblioteca"
+
+#. Translators: the `{}` must be left unmodified;
+#. it will be expanded to the number of playlists added
+#: src/window.rs:626
+#, rust-format
+msgid "Added one playlist to the library"
+msgid_plural "Added {} playlists to the library"
+msgstr[0] "Se agregó una lista de reproducción a la biblioteca"
+msgstr[1] "Se agregaron {} listas de reproducción a la biblioteca"
+
+#: src/window.rs:635
+msgid "Unable to add the folder to the library"
+msgstr "No se pudo agregar la carpeta a la biblioteca"
+
+#: src/window.rs:652
+msgid "Clear Library?"
+msgstr "¿Vaciar la biblioteca?"
+
+#: src/window.rs:654
+msgid ""
+"All artists, albums, and songs will be removed from your library. Your music "
+"files and the queue will not be affected."
+msgstr ""
+"Todos los artistas, álbumes y canciones se eliminarán de tu biblioteca. Tus "
+"archivos de música y la cola no se verán afectados."
+
+#: src/window.rs:660
+msgid "_Cancel"
+msgstr "_Cancelar"
+
+#: src/window.rs:661
+msgid "_Clear"
+msgstr "_Vaciar"
+
+#: src/window.rs:672
+msgid "Library cleared"
+msgstr "Biblioteca vaciada"
+
+#: src/window.rs:676
+msgid "Unable to clear the library"
+msgstr "No se pudo vaciar la biblioteca"
+
+#: src/window.rs:710
+msgid "Please wait until the songs finish loading"
+msgstr "Espera hasta que terminen de cargarse las canciones"
+
+#: src/window.rs:929
+msgid "No available song found"
+msgstr "No se encontró ninguna canción disponible"
+
+#: src/window.rs:995
+msgid "No songs found"
+msgstr "No se encontraron canciones"
+
+#: src/window.rs:997
+msgid "The song is already in the queue"
+msgstr "La canción ya está en la cola"
+
+#: src/window.rs:999
+msgid "The songs are already in the queue"
+msgstr "Las canciones ya están en la cola"
+
+#: src/window.rs:1052
+msgid "The song will play next"
+msgstr "La canción se reproducirá a continuación"
+
+#: src/window.rs:1054
+msgid "Added a new song"
+msgstr "Se agregó una canción nueva"
+
+#: src/window.rs:1056
+msgid "Play"
+msgstr "Reproducir"
+
+#. Translators: the `{}` must be left unmodified;
+#. it will be expanded to the number of songs
+#: src/window.rs:1063
+#, rust-format
+msgid "One song will play next"
+msgid_plural "{} songs will play next"
+msgstr[0] "Una canción se reproducirá a continuación"
+msgstr[1] "{} canciones se reproducirán a continuación"
+
+#. Translators: the `{}` must be left unmodified;
+#. it will be expanded to the number of songs added
+#. to the queue
+#: src/window.rs:1073
+#, rust-format
+msgid "Added one song"
+msgid_plural "Added {} songs"
+msgstr[0] "Se agregó una canción"
+msgstr[1] "Se agregaron {} canciones"
+
+#: src/window.rs:1777
+msgid "Unable to access dropped files"
+msgstr "No se pudo acceder a los archivos arrastrados"
+
+#: src/window.rs:1876
+#, rust-format
+msgid "{} minute"
+msgid_plural "{} minutes"
+msgstr[0] "{} minuto"
+msgstr[1] "{} minutos"
+
+#: src/window.rs:1887
+#, rust-format
+msgid "{hours} hour {minutes} remaining"
+msgid_plural "{hours} hours {minutes} remaining"
+msgstr[0] "{hours} hora {minutes} restante"
+msgstr[1] "{hours} horas {minutes} restantes"
+
+#. Translators: the '{}' must be left unmodified, and
+#. it will be replaced by the number of minutes remaining
+#. in the queue
+#: src/window.rs:1897
+#, rust-format
+msgid "{} minute remaining"
+msgid_plural "{} minutes remaining"
+msgstr[0] "{} minuto restante"
+msgstr[1] "{} minutos restantes"
+
+#: src/window.rs:2007
+msgid "No song selected"
+msgstr "Ninguna canción seleccionada"
+
+#. Translators: The '{}' must be left unmodified, and
+#. it is expanded to the number of songs selected
+#: src/window.rs:2012
+#, rust-format
+msgid "{} song selected"
+msgid_plural "{} songs selected"
+msgstr[0] "{} canción seleccionada"
+msgstr[1] "{} canciones seleccionadas"
+
+#: src/window.rs:2089
+msgid "Unable to open folder"
+msgstr "No se pudo abrir la carpeta"
