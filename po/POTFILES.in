@@ -9,6 +9,7 @@ src/gtk/help-overlay.ui
 src/gtk/lastfm-dialog.ui
 src/gtk/library-row.ui
 src/gtk/library-view.ui
+src/gtk/metadata-dialog.ui
 src/gtk/playback-control.ui
 src/gtk/queue-row.ui
 src/gtk/queue-view.ui
@@ -19,5 +20,6 @@ src/lastfm.rs
 src/lastfm_dialog.rs
 src/library_item.rs
 src/library_view.rs
+src/metadata_dialog.rs
 src/playback_control.rs
 src/window.rs
