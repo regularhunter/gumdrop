@@ -14,7 +14,7 @@
         "--device=dri",
         "--socket=wayland",
         "--socket=pulseaudio",
-        "--filesystem=xdg-music:ro"
+        "--filesystem=xdg-music"
     ],
     "build-options" : {
         "append-path" : "/usr/lib/sdk/rust-stable/bin",
