@@ -2,6 +2,10 @@
 
 All notable changes to this project will be documented in this file.
 
+## 0.4.1 - 2026-12-18
+
+- Spanish translation added by Deimos Hall (@DeimosHall)
+
 ## 0.4.0 - 2026-12-09
 
 - Last.fm support (now requires network permissions)
