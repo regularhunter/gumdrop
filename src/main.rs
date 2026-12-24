@@ -15,6 +15,8 @@ mod library_item;
 mod library_row;
 mod library_view;
 mod marquee;
+mod metadata;
+mod metadata_dialog;
 mod playback_control;
 mod queue_row;
 mod queue_view;
