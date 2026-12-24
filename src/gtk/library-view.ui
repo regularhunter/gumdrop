@@ -363,7 +363,7 @@
     <property name="item-type">GumdropLibraryItem</property>
   </object>
   <menu id="context_menu_model">
-    <section>
+    <section id="queue_menu_section">
       <item>
         <attribute name="label" translatable="yes">Play Next</attribute>
         <attribute name="action">library.play-next</attribute>
@@ -371,6 +371,12 @@
       <item>
         <attribute name="label" translatable="yes">Add to Queue</attribute>
         <attribute name="action">library.add-to-queue</attribute>
+      </item>
+    </section>
+    <section>
+      <item>
+        <attribute name="label" translatable="yes">Edit Metadata</attribute>
+        <attribute name="action">library.edit-metadata</attribute>
       </item>
     </section>
   </menu>

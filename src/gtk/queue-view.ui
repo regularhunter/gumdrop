@@ -148,5 +148,11 @@
         <attribute name="action">queue-view.remove-from-queue</attribute>
       </item>
     </section>
+    <section>
+      <item>
+        <attribute name="label" translatable="yes">Edit Metadata</attribute>
+        <attribute name="action">queue-view.edit-metadata</attribute>
+      </item>
+    </section>
   </menu>
 </interface>
