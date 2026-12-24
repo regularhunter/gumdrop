@@ -42,6 +42,14 @@ Recommended
 - gnome-builder
 ```
 
+Packaging
+-----------------------------------
+
+Anyone interested in packaging Gumdrop for your Linux distribution of choice may 
+refer to [this reference RPM on OBS](https://build.opensuse.org/package/show/home:regularhunter:branches:GNOME:Apps/gumdrop). 
+Gumdrop is packaged similar to Amberol with the addition of an openssl 
+dependency for Last.fm connectivity.
+
 How to obtain debugging information
 -----------------------------------
 
