@@ -16,12 +16,6 @@ Amberol is an intentionally simple application. Gumdrop's goals are of a larger 
 persistent organization of large music libraries and integration with Last.fm. Gumdrop is intended 
 for browsing large music collections, Amberol is not.
 
-------------
-
-Please, see the [contribution guide](./CONTRIBUTING.md) if you wish to report
-and issue, fix a bug, or implement a new feature.
-
-
 Building
 -----------------------------------
 
@@ -49,6 +43,12 @@ Anyone interested in packaging Gumdrop for your Linux distribution of choice may
 refer to [this reference RPM on OBS](https://build.opensuse.org/package/show/home:regularhunter:branches:GNOME:Apps/gumdrop). 
 Gumdrop is packaged similar to Amberol with the addition of an openssl 
 dependency for Last.fm connectivity.
+
+Contributing
+-----------------------------------
+
+Please read the [contribution guide](./CONTRIBUTING.md) if you wish to report
+and issue, fix a bug, or implement a new feature.
 
 How to obtain debugging information
 -----------------------------------
