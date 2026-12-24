@@ -141,6 +141,10 @@ impl Controller for MprisController {
         self.update_metadata();
     }
 
+    fn refresh_song(&self, song: &Song) {
+        self.set_song(song);
+    }
+
     fn set_position(&self, position: u64, notify: bool) {
         let pos = Time::from_secs(position as i64);
         if let Some(mpris) = self.mpris.get() {

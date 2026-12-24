@@ -89,6 +89,15 @@ impl LastfmController {
         scrobble.with_timestamp(self.started_at.get().unwrap_or_else(Self::now));
         lastfm::Client::global().scrobble(scrobble);
     }
+
+    fn announce(&self) {
+        if let Some(track) = self.track.borrow().as_ref() {
+            if self.started_at.get().is_none() {
+                self.started_at.set(Some(Self::now()));
+            }
+            lastfm::Client::global().now_playing(track.scrobble());
+        }
+    }
 }
 
 impl Controller for LastfmController {
@@ -99,12 +108,7 @@ impl Controller for LastfmController {
         // Announce the track whenever playback starts or resumes since Last.fm
         // expires the now playing status after the track's duration
         if playing && !was_playing {
-            if let Some(track) = self.track.borrow().as_ref() {
-                if self.started_at.get().is_none() {
-                    self.started_at.set(Some(Self::now()));
-                }
-                lastfm::Client::global().now_playing(track.scrobble());
-            }
+            self.announce();
         }
     }
 
@@ -118,6 +122,13 @@ impl Controller for LastfmController {
         // The player pauses before switching songs and resumes afterwards so
         // clearing this makes the resume announce the new track
         self.playing.set(false);
+    }
+
+    fn refresh_song(&self, song: &Song) {
+        self.track.replace(Track::from_song(song));
+        if self.playing.get() {
+            self.announce();
+        }
     }
 
     fn set_position(&self, position: u64, notify: bool) {

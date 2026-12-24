@@ -176,6 +176,19 @@ impl PlayerState {
         self.notify("position");
     }
 
+    pub fn refresh_song(&self) {
+        for property in [
+            "title",
+            "artist",
+            "album",
+            "audio-format",
+            "duration",
+            "cover",
+        ] {
+            self.notify(property);
+        }
+    }
+
     pub fn position(&self) -> u64 {
         self.imp().position.get()
     }

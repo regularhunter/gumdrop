@@ -5,6 +5,7 @@
 use std::{
     cell::RefCell,
     fmt::{self, Display, Formatter},
+    path::PathBuf,
     rc::Rc,
 };
 
@@ -554,6 +555,21 @@ impl AudioPlayer {
         if self.queue.is_empty() {
             self.state.set_current_song(None);
         }
+    }
+
+    pub fn reload_songs(&self, paths: &[PathBuf]) -> bool {
+        let reloaded = self.queue.reload_songs(paths);
+
+        let current = match self.state.current_song() {
+            Some(song) if reloaded.contains(&song) => song,
+            _ => return false,
+        };
+
+        self.state.refresh_song();
+        for c in &self.controllers {
+            c.refresh_song(&current);
+        }
+        true
     }
 
     pub fn set_replaygain(&self, replaygain: ReplayGainMode) {

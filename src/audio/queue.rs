@@ -2,7 +2,7 @@
 // SPDX-FileCopyrightText: 2025  Hunter Wardlaw
 // SPDX-License-Identifier: GPL-3.0-or-later
 
-use std::cell::Cell;
+use std::{cell::Cell, path::PathBuf};
 
 use gtk::{gio, glib, prelude::*, subclass::prelude::*};
 
@@ -214,22 +214,42 @@ impl Queue {
         }
     }
 
-    fn release_cover(&self, song: &Song) {
-        let uuid = match song.cover_uuid() {
-            Some(uuid) => uuid,
-            None => return,
-        };
+    pub fn reload_songs(&self, paths: &[PathBuf]) -> Vec<Song> {
+        let mut reloaded = Vec::new();
+        let mut old_covers = Vec::new();
 
+        for song in self.imp().store.iter::<Song>().filter_map(Result::ok) {
+            if song.file().path().is_some_and(|p| paths.contains(&p)) {
+                // A new album title or artist means a new cover
+                old_covers.extend(song.cover_uuid());
+                song.reload();
+                reloaded.push(song);
+            }
+        }
+
+        for uuid in old_covers {
+            self.release_cover_uuid(&uuid);
+        }
+        reloaded
+    }
+
+    fn release_cover(&self, song: &Song) {
+        if let Some(uuid) = song.cover_uuid() {
+            self.release_cover_uuid(&uuid);
+        }
+    }
+
+    fn release_cover_uuid(&self, uuid: &str) {
         let store = &self.imp().store;
         let in_use = (0..store.n_items()).any(|i| {
             store
                 .item(i)
                 .and_downcast::<Song>()
-                .is_some_and(|s| s.has_cover(&uuid))
+                .is_some_and(|s| s.has_cover(uuid))
         });
 
         if !in_use {
-            CoverCache::global().lock().unwrap().remove(&uuid);
+            CoverCache::global().lock().unwrap().remove(uuid);
         }
     }
 

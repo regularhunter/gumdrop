@@ -380,6 +380,22 @@ impl Song {
         glib::Object::new()
     }
 
+    // Reads the tags again (e.g. after they were edited)
+    pub fn reload(&self) {
+        let uri = self.uri();
+        let data = SongData::from_uri(&uri);
+        // Reading failed: keep the old tags rather than lose the file
+        if data.uri() != uri {
+            warn!("Unable to reload {}", uri);
+            return;
+        }
+
+        self.imp().data.replace(data);
+        for property in ["artist", "title", "album", "duration", "cover"] {
+            self.notify(property);
+        }
+    }
+
     pub fn equals(&self, other: &Self) -> bool {
         if self.uuid().is_some() && other.uuid().is_some() {
             self.uuid() == other.uuid()
