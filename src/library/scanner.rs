@@ -148,6 +148,16 @@ where
     index(db, files, false)
 }
 
+pub fn reindex_files(db: &LibraryDB, files: &[PathBuf]) -> Result<usize> {
+    let mut known = Vec::with_capacity(files.len());
+    for path in files {
+        if db.track(path)?.is_some() {
+            known.push(path.clone());
+        }
+    }
+    index(db, known, true)
+}
+
 fn index<I>(db: &LibraryDB, files: I, force: bool) -> Result<usize>
 where
     I: IntoIterator<Item = PathBuf>,
